@@ -1,0 +1,3 @@
+git clone https://github.com/hermannnoubissi99-blip/kabi-taxi.git
+cd kabi-taxi
+npm create vite@latest . -- --template react
